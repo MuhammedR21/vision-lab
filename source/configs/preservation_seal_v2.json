@@ -1,0 +1,9 @@
+{
+  "reason": "Initial seal accidentally listed its own empty-file hash. Initial evidence is retained unchanged; independent v2 seals every original snapshot file including the initial seal.",
+  "files": {
+    "original_submission.zip": "dea5433753bf2a5d5c29be9609add1fcff4602f0bc118ce6e7c7582cfcdd29f1",
+    "research_manifest.json": "c2b1781ec0a052329c444ee44c26c111827f64bc3130bebb557fdd914bdab8e7",
+    "snapshot_seal.json": "3af8fd95d4d6f256f86abfc6678e991a8ea5cd9e9dbd680d80102b6493b16c21",
+    "submission_manifest.json": "2ce576af25e7304de7628e81e96c96e28db12ead3fc0a0ca33d94ecee15c450c"
+  }
+}

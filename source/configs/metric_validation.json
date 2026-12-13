@@ -1,0 +1,20 @@
+{
+  "status": "Predefined before local metric results; no tolerance adjustment after scoring",
+  "niqe": {
+    "fixture": "baboon.png",
+    "expected_matlab_r2021a": 5.72957338,
+    "absolute_tolerance": 0.001,
+    "relative_tolerance": 0,
+    "reference": "BasicSR calculate_niqe docstring, pinned source in vendor/basicsr_niqe_original.py",
+    "preprocessing": "BGR uint8 -> MATLAB BT.601 limited-range Y float32 -> round; crop_border=0"
+  },
+  "brisque": {
+    "absolute_tolerance": 0.002,
+    "relative_tolerance": 0,
+    "reference": "OpenCV 4.11.0 quality regression tests; tolerance from test_precomp.hpp",
+    "fixtures": [
+      {"path": "rock_1.bmp", "decode": "grayscale", "expected": 31.866388320922852},
+      {"path": "RubberWhale1.png", "decode": "unchanged BGR", "expected": 9.754480361938477}
+    ]
+  }
+}

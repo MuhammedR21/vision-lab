@@ -1,0 +1,21 @@
+# Local environments and generated files
+.venv*/
+__pycache__/
+*.py[cod]
+.cache*/
+.pytest_cache/
+outputs/
+preservation/
+desktop_builds/
+desktop_delivery/
+delivery/
+*.exe
+*.dll
+*.zip
+.env
+.env.*
+*.pem
+*.key
+# Local review tooling
+prepare_review.py
+verification.json

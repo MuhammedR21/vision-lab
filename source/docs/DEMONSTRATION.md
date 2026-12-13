@@ -1,0 +1,12 @@
+# Canlı gösterim ve kontrol listesi
+
+1. README kurulumuyla `run.py app` başlatın; Gece sokağı örneğini seçin. Seçilmiş hibrit ile İyileştir'e basın. Boyutları, yan yana pikselleri, süreyi, p/clipLimit/alpha'yı ve Y histogramını açıklayın.
+2. PNG indirin. Görüntü ölçüleri korunur; kayıpsız PNG dosyası uygulama çıktı piksellerini taşır. JPG/PNG yükleyerek örnek seçiminin yerini aldığını gösterin. Hatalı/alpha/16bit girdi için açıklamalı ret beklenir.
+3. Parametre Analizi: p=.4/.5/.7, clip2/3/4 ve tile8/16 ile yalnız elle demo. Gamma reciprocal1/p sözleşmesini açıklayın. Üçlü sabit/eski/yeni otomatik karşılaştırmayı ve hibritte doğrulanmış bilateral seçeneğini gösterin. Yeni bilimsel ayar seçilmez.
+4. Yöntem Karşılaştırması: aynı girdi; referanssız metrikler ve boş PSNR/SSIM. Referans varsa kullanıcı gerçek piksel hizalamasını bilerek onaylamalıdır; eşit boyut yeterli değildir. SMALL native çiftlerini bu amaçla kullanmayın.
+5. Deney Sonuçları: nativeLOL ile max320LOL'u ayırın. Sentetik development/önceden incelenmiş validation/gerçek aktarımı ayrı gösterin. Kontrollü ablasyon ve adil süre sekmelerini açın; başarı, sentetik başarısızlık ve gerçek başarısızlık görsellerini seçin. Ham tabloyu CSV indirin. Veri kapsamını her zaman okuyun.
+6. Terminalde smoke/verify gösterilebilir. Tam reproduction, dış veri hash kontrolü ve yeni run-id ister; sunumda eski çıktıyı overwrite eden bir komut kullanılmaz.
+
+Gerçek browser QA: dört sekme; JPG yükleme (dark_interior500×889), seçilmiş hibrit, elle gamma denemesi, dört yöntemli referanssız karşılaştırma, kayıtlı sonuç ekranı, otomatik parametreler/histogram ve PNG indirme gözlendi. Tarayıcı indirme otomasyonunda uzun gecikme yaşandı fakat dosya sonunda alındı; gerçek indirilen dosya piksel eşitliği bağımsız doğrulandı. Playwright downloadMedia bu Streamlit buttonunda URL bulamadı; olay tabanlı download kullanıldı. Tarayıcı konsolunda kontrol anında hata yoktu.
+
+Ekran görüntüleri reports/phase7a-r01/screenshots altındadır. Dar gerçek in-app görünüm yakalandı; screenshot için viewport değiştirilmedi. Tam sayfa yakalama Streamlit iç kaydırma alanının tamamını tek kareye sığdırmaz. Tabloların sayısal alanları ayrıca AppTest ile denetlendi. Gerçek tarayıcıda tüm13yöntem×renk seçeneklerinin tek tek elle gezildiği iddia edilmez; bu kapsam otomatik testlerdedir. Streamlit'in bazı görünmeyen/erişilebilirlik etiketleri İngilizce kalır; ekran okuyucu tam Türkçe yerelleştirmesi doğrulanmadı.
