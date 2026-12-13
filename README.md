@@ -78,4 +78,4 @@ py -3.12 -m venv .venv
 
 Bilimsel deneyler, yöntemlerin matematiksel açıklamaları ve ayrıntılı sonuçlar proje raporunda yer almaktadır. Masaüstü uygulaması etkileşimli kullanım için ayrı bir hibrit sürüm içerir.
 
-<sub>Arayüz örneği: Pexels, fotoğraf 16446482. Üçüncü taraf bileşenlerin atıfları ilgili lisans dosyalarında yer almaktadır.</sub>
+
