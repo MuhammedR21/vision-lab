@@ -2,6 +2,10 @@
 
 # VISION LAB
 
+**Proje Ekibi:** [Muhammed Muhammed (@MuhammedR21)](https://github.com/MuhammedR21) ve [Mohammad Alhamoud (@anwer-1)](https://github.com/anwer-1)
+
+Bu proje, Muhammed Muhammed ve Mohammad Alhamoud tarafından ortaklaşa geliştirilmiştir.
+
 ### Düşük Işıklı Görüntü İyileştirme
 
 Karanlık görüntülerde ayrıntıları daha görünür hale getiren, farklı görüntü işleme yöntemlerini tek bir arayüzde deneyebileceğiniz masaüstü uygulaması.
