@@ -66,6 +66,12 @@ py -3.12 -m venv .venv
 | `configs/`, `data/`, `scientific/` | Uygulamanın çalışması ve sonuç ekranı için gerekli kaynaklar |
 | `run_desktop.py` | Uygulamanın başlangıç dosyası |
 
+## Geliştiriciler
+
+| Muhammed Muhammed | Mohammad Alhamoud |
+| :---: | :---: |
+| [@MuhammedR21](https://github.com/MuhammedR21) | [@anwer-1](https://github.com/anwer-1) |
+
 ## Akademik Bilgi
 
 **OSTİM Teknik Üniversitesi — Sayısal Görüntü İşleme Dönem Projesi**
