@@ -1,0 +1,215 @@
+[
+  {
+    "caption": "Se\u00e7ilen mean-b025-t050 politikas\u0131n\u0131n kavramsal \u015femas\u0131; BF ayr\u0131 ablasyondur.",
+    "contexts": [
+      "Phase5 locked policy"
+    ],
+    "data": "F01_PIPELINE_v2_data.json",
+    "height_px": 1560,
+    "id": "F01_PIPELINE",
+    "png": "F01_PIPELINE_v2.png",
+    "selection_rule": "Frozen Phase5 policy; no measurements",
+    "svg": "F01_PIPELINE_v2.svg",
+    "text_count": 16,
+    "width_px": 3600
+  },
+  {
+    "caption": "D\u00f6rt renk uzay\u0131nda dondurulmu\u015f .4/.5/.7 gamma deneyi.",
+    "contexts": [
+      "synthetic development max320"
+    ],
+    "data": "F02_GAMMA_SENSITIVITY_data.json",
+    "height_px": 2190,
+    "id": "F02_GAMMA_SENSITIVITY",
+    "png": "F02_GAMMA_SENSITIVITY.png",
+    "selection_rule": "All12 gamma configurations",
+    "svg": "F02_GAMMA_SENSITIVITY.svg",
+    "text_count": 35,
+    "width_px": 3600
+  },
+  {
+    "caption": "T\u00fcm24 CLAHE yap\u0131land\u0131rmas\u0131n\u0131n PSNR/SSIM duyarl\u0131l\u0131\u011f\u0131.",
+    "contexts": [
+      "synthetic development max320"
+    ],
+    "data": "F03_CLAHE_SENSITIVITY_data.json",
+    "height_px": 3480,
+    "id": "F03_CLAHE_SENSITIVITY",
+    "png": "F03_CLAHE_SENSITIVITY.png",
+    "selection_rule": "All24 CLAHE configurations",
+    "svg": "F03_CLAHE_SENSITIVITY.svg",
+    "text_count": 67,
+    "width_px": 3600
+  },
+  {
+    "caption": "Renk uzay\u0131 kar\u015f\u0131la\u015ft\u0131rmas\u0131",
+    "contexts": [
+      "Sentetik geli\u015ftirme; pair_000489-a0.1-poisson_read; kaynak: SMALL CC BY 4.0"
+    ],
+    "data": "F04_COLOR_SPACES_data.json",
+    "height_px": 3960,
+    "id": "F04_COLOR_SPACES",
+    "png": "F04_COLOR_SPACES.png",
+    "selection_rule": "first frozen Phase4 source,attenuation.1,poisson_read",
+    "svg": "F04_COLOR_SPACES.svg",
+    "text_count": 17,
+    "width_px": 4140
+  },
+  {
+    "caption": "\u00d6zg\u00fcn native LOL benchmark; y\u00f6ntem varyantlar\u0131 etiketlerde belirtilir.",
+    "contexts": [
+      "real LOL native;15 pairs"
+    ],
+    "data": "F06_NATIVE_CLASSICAL_data.json",
+    "height_px": 2700,
+    "id": "F06_NATIVE_CLASSICAL",
+    "png": "F06_NATIVE_CLASSICAL.png",
+    "selection_rule": "All12 original summary rows in original order",
+    "svg": "F06_NATIVE_CLASSICAL.svg",
+    "text_count": 64,
+    "width_px": 3600
+  },
+  {
+    "caption": "Sentetik sonu\u00e7lar; ger\u00e7ek foto\u011fraf benchmarklar\u0131yla ortak s\u0131ralama de\u011fildir.",
+    "contexts": [
+      "synthetic development max320",
+      "inspected synthetic validation max320"
+    ],
+    "data": "F07_SYNTHETIC_RESULTS_data.json",
+    "height_px": 3390,
+    "id": "F07_SYNTHETIC_RESULTS",
+    "png": "F07_SYNTHETIC_RESULTS.png",
+    "selection_rule": "Fixed six-method presentation subset",
+    "svg": "F07_SYNTHETIC_RESULTS.svg",
+    "text_count": 78,
+    "width_px": 3600
+  },
+  {
+    "caption": "Ger\u00e7ek LOL max320 sonu\u00e7lar\u0131; native F06 ile birle\u015ftirilemez.",
+    "contexts": [
+      "real inspected LOL max320;15 pairs"
+    ],
+    "data": "F08_REAL_LOL_data.json",
+    "height_px": 2100,
+    "id": "F08_REAL_LOL",
+    "png": "F08_REAL_LOL.png",
+    "selection_rule": "Fixed six-method presentation subset",
+    "svg": "F08_REAL_LOL.svg",
+    "text_count": 40,
+    "width_px": 3600
+  },
+  {
+    "caption": "NIQE/BRISQUE uyu\u015fmazl\u0131\u011f\u0131 ve referanss\u0131z aktar\u0131m.",
+    "contexts": [
+      "real MEF max320;17 scenes",
+      "real SMALL max320;5 training scenes"
+    ],
+    "data": "F09_REAL_NO_REFERENCE_data.json",
+    "height_px": 3390,
+    "id": "F09_REAL_NO_REFERENCE",
+    "png": "F09_REAL_NO_REFERENCE.png",
+    "selection_rule": "Fixed six-method presentation subset",
+    "svg": "F09_REAL_NO_REFERENCE.svg",
+    "text_count": 78,
+    "width_px": 3600
+  },
+  {
+    "caption": "Ayn\u0131 ko\u015fullardaki farklar; e\u015flenik kontroller kuvvet kar\u0131\u015ft\u0131r\u0131c\u0131s\u0131n\u0131 g\u00f6r\u00fcn\u00fcr k\u0131lar.",
+    "contexts": [
+      "synthetic development max320",
+      "inspected synthetic validation max320"
+    ],
+    "data": "F10_CONTROLLED_ABLATION_data.json",
+    "height_px": 2460,
+    "id": "F10_CONTROLLED_ABLATION",
+    "png": "F10_CONTROLLED_ABLATION.png",
+    "selection_rule": "Eight predeclared contrasts;both synthetic roles",
+    "svg": "F10_CONTROLLED_ABLATION.svg",
+    "text_count": 32,
+    "width_px": 3600
+  },
+  {
+    "caption": "Faz5 yaln\u0131zca ek pixel-equivalent timing verileri; tan\u0131lama maliyetli s\u00fcreler kullan\u0131lmaz.",
+    "contexts": [
+      "real inspected LOL max320;enhancement-only timing"
+    ],
+    "data": "F11_FAIR_RUNTIME_data.json",
+    "height_px": 2970,
+    "id": "F11_FAIR_RUNTIME",
+    "png": "F11_FAIR_RUNTIME.png",
+    "selection_rule": "All14 methods;real LOL subset only",
+    "svg": "F11_FAIR_RUNTIME.svg",
+    "text_count": 38,
+    "width_px": 3600
+  },
+  {
+    "caption": "Ba\u015far\u0131l\u0131 ko\u015ful: sentetik geli\u015ftirme",
+    "contexts": [
+      "SMALL t\u00fcrevi; pair_000636-a0.5-none; CC BY 4.0; performansa g\u00f6re se\u00e7ilmi\u015f \u00f6rnek"
+    ],
+    "data": "F12_SUCCESS_data.json",
+    "height_px": 2220,
+    "id": "F12_SUCCESS",
+    "png": "F12_SUCCESS.png",
+    "selection_rule": "max existing development delta SSIM; tie input ID",
+    "svg": "F12_SUCCESS.svg",
+    "text_count": 9,
+    "width_px": 3120
+  },
+  {
+    "caption": "Ba\u015far\u0131s\u0131z ko\u015ful: sentetik geli\u015ftirme",
+    "contexts": [
+      "SMALL t\u00fcrevi; pair_000489-a0.1-poisson_read; CC BY 4.0; performansa g\u00f6re se\u00e7ilmi\u015f \u00f6rnek"
+    ],
+    "data": "F13_SYNTHETIC_FAILURE_data.json",
+    "height_px": 2220,
+    "id": "F13_SYNTHETIC_FAILURE",
+    "png": "F13_SYNTHETIC_FAILURE.png",
+    "selection_rule": "existing minimum-delta failure; no reselection",
+    "svg": "F13_SYNTHETIC_FAILURE.svg",
+    "text_count": 9,
+    "width_px": 3120
+  },
+  {
+    "caption": "Ger\u00e7ek karanl\u0131k g\u00f6r\u00fcnt\u00fcde aktar\u0131m s\u0131n\u0131r\u0131",
+    "contexts": [
+      "MEF / Waterloo; ilk sabit girdi; max320; referanss\u0131z; kaynak bildirimi pakette"
+    ],
+    "data": "F14_REAL_FAILURE_data.json",
+    "height_px": 2220,
+    "id": "F14_REAL_FAILURE",
+    "png": "F14_REAL_FAILURE.png",
+    "selection_rule": "first fixed MEF specification input; no score-based choice",
+    "svg": "F14_REAL_FAILURE.svg",
+    "text_count": 9,
+    "width_px": 3120
+  },
+  {
+    "caption": "Histogram bir kalite s\u0131ralamas\u0131 de\u011fildir; g\u00fcr\u00fclt\u00fc de da\u011f\u0131l\u0131m\u0131 geni\u015fletebilir.",
+    "contexts": [
+      "synthetic development max320"
+    ],
+    "data": "F05_HISTOGRAM_data.json",
+    "height_px": 2280,
+    "id": "F05_HISTOGRAM",
+    "png": "F05_HISTOGRAM.png",
+    "selection_rule": "Existing Phase5 worst development condition",
+    "svg": "F05_HISTOGRAM.svg",
+    "text_count": 21,
+    "width_px": 3600
+  },
+  {
+    "caption": "Parametre da\u011f\u0131l\u0131m\u0131 ve clamp etkisi; \u015fiddetli karanl\u0131\u011fa aktar\u0131m s\u0131n\u0131rl\u0131d\u0131r.",
+    "contexts": [
+      "real inspected LOL max320;15 pairs"
+    ],
+    "data": "F15_GAMMA_DISTRIBUTION_data.json",
+    "height_px": 2280,
+    "id": "F15_GAMMA_DISTRIBUTION",
+    "png": "F15_GAMMA_DISTRIBUTION.png",
+    "selection_rule": "All15 LOL inputs;fixed native/resized separation",
+    "svg": "F15_GAMMA_DISTRIBUTION.svg",
+    "text_count": 21,
+    "width_px": 3600
+  }
+]

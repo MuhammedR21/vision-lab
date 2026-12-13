@@ -1,0 +1,23 @@
+[
+  {
+    "path": "models/brisque_model_live.yml",
+    "sha256": "4c44c7eec9e5139830c0bb0e4a044c9cd351ba5bbc9e3798beca3243e2782ff4",
+    "size_bytes": 567815,
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_contrib/4.11.0/modules/quality/samples/brisque_model_live.yml",
+    "license": "Apache-2.0 OpenCV plus original UT Austin/LIVE notice in qualitybrisque.cpp; fixture-specific image license not separately established, local regression use only"
+  },
+  {
+    "path": "models/brisque_range_live.yml",
+    "sha256": "a18427f4f7ad087524bd0d63389649a3899b51ca6d44a4d5f8d8171f1f914a9c",
+    "size_bytes": 1356,
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_contrib/4.11.0/modules/quality/samples/brisque_range_live.yml",
+    "license": "Apache-2.0 OpenCV plus original UT Austin/LIVE notice in qualitybrisque.cpp; fixture-specific image license not separately established, local regression use only"
+  },
+  {
+    "path": "models/niqe_pris_params.npz",
+    "sha256": "2a7c182a68c9e7f1b2e2e5ec723279d6f65d912b6fcaf37eb2bf03d7367c4296",
+    "size_bytes": 11850,
+    "source_url": "https://raw.githubusercontent.com/XPixelGroup/BasicSR/8d56e3a045f9fb3e1d8872f92ee4a4f07f886b0a/basicsr/metrics/niqe_pris_params.npz",
+    "license": "Apache-2.0 BasicSR; original MATLAB-model provenance retained"
+  }
+]
